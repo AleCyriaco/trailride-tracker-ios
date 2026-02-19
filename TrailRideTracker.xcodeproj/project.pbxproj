@@ -1,0 +1,927 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00B9F0D126890AD426F76548 /* RideDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A96AD0BF263A30BF91A34364 /* RideDetailView.swift */; };
+		05111AB6D466244D27920B25 /* CompareView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DEFAF6F1445EC6E94678160 /* CompareView.swift */; };
+		059D8802E4DA83E69ADFAE6B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4AC8F9ABE2FABC0A8FAD73C7 /* Assets.xcassets */; };
+		10695E733D2C0BE3735CA76C /* CompareViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A431B7B421CAD5F932BF9D7 /* CompareViewModel.swift */; };
+		11CBDF1A5E9AB2E30D4F1F3B /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88653A4416BA39C3B01CE49C /* Theme.swift */; };
+		1563FA75ED7FDC6CCB26FE2F /* LiveHealthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ACBE65BF9D5A371EBE3C4D9 /* LiveHealthViewModel.swift */; };
+		1F77B83388703D51F404E79B /* Ride.swift in Sources */ = {isa = PBXBuildFile; fileRef = F887C493746149136F60ABBE /* Ride.swift */; };
+		203A8BE311C09CAB217320A4 /* LiveRideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A041CA41080CE08178F868 /* LiveRideView.swift */; };
+		222D651431C1AE8B3BCFD5E6 /* TrackingLogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DDBA4C1AAAC9A18AE26B3BB /* TrackingLogicTests.swift */; };
+		2601133BF41E9329B19024BF /* WatchConnectivityServiceWatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB01FDE4A7ACCA1D5E395D32 /* WatchConnectivityServiceWatch.swift */; };
+		2C4E409E9FB87CE19FF7165B /* RideStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40D60800D5B63E1B423603C2 /* RideStatus.swift */; };
+		2D1A1EBF650041D077AF07C9 /* WeatherSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27AEE9C3DE01F2776AC3953A /* WeatherSnapshot.swift */; };
+		2E5D681370F28B6D0DC9F92D /* StopRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5F5D529500A915D6FCD3D59 /* StopRecord.swift */; };
+		3121FE03E8F7FE84EA87C92E /* SensorPanelViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DF35BCA5B026C3BE331A8FD /* SensorPanelViewModel.swift */; };
+		337F23F98F08CBEE8C3AB7CE /* WatchRideViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1E93C340C15F02C38421EE7 /* WatchRideViewModel.swift */; };
+		3B1DB3DDB6A3C52A7F420363 /* WeatherCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 897D14206CFEFD7AC7F27FA1 /* WeatherCard.swift */; };
+		40A70F67DF029B033C33DC19 /* GeoUtilsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3473380ADAAB99B4B9477711 /* GeoUtilsTests.swift */; };
+		418F27719615B501C9490564 /* TrailRideWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0D8FE483C43531B415CDBBF /* TrailRideWatchApp.swift */; };
+		4ADECF057CC0E0E13B6CB818 /* ExportCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C83875B6F72BACB4661F4C3 /* ExportCard.swift */; };
+		5147CFB4555C131CA9DABE15 /* TrackPoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 718074405D1A806E702F6587 /* TrackPoint.swift */; };
+		53895727A6A0456CCC8E550E /* RideDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AE0770045F6B880289F9E7A /* RideDetailViewModel.swift */; };
+		58DAC3E97017DE08F016B191 /* ExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27145A82EA2E6D64739570DF /* ExportService.swift */; };
+		659A465EA8509FB8F51DE902 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05D6D32988D5A279331C3C90 /* HistoryView.swift */; };
+		698A858EDC805AD9DFAF4A7C /* BLESensorPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24C76AFC002D7B0F0D1AA560 /* BLESensorPanelView.swift */; };
+		69999C1937CB60DE020F7266 /* GeoUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6458FF118668FA9872408C84 /* GeoUtils.swift */; };
+		718A7553BD3D73B28E35E85E /* RideDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABC339FD5AC44DC1620E4A6B /* RideDetail.swift */; };
+		7FFEC822789AE5435741156E /* HealthImportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9353398B7BCA389E18D7B829 /* HealthImportService.swift */; };
+		81B0A90621F10528D50F1520 /* AppDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA33B47B76CBE812DEFEF2E9 /* AppDatabase.swift */; };
+		864AE8FFAC36465B3027899D /* TrackingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 003C639B3D6A30E11E32CFBC /* TrackingService.swift */; };
+		8BB1F61C83F177575F460B9D /* RideControlsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1F99D1C8ED38D66A88B0A6 /* RideControlsView.swift */; };
+		8D91F8FF9256FBEAE574649A /* SensorSample.swift in Sources */ = {isa = PBXBuildFile; fileRef = F57A1965590DC15106CC73C2 /* SensorSample.swift */; };
+		9670C045E0E0B8C0B67068B9 /* RideRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6324B467CC75DD48DC7835BD /* RideRepository.swift */; };
+		96A372D990378E72F64445EF /* WeatherParsingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7DD26B7026E64D159D28C2E /* WeatherParsingTests.swift */; };
+		977D2178ED9242D647DC4AD4 /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2153D44D43CE16A197B2DC /* Formatters.swift */; };
+		9D50C359ABB0514C3CF17F2B /* LiveRideViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 619D7A9EC713FD5E451131E8 /* LiveRideViewModel.swift */; };
+		A56A8DE741791F2923FB79A3 /* BleSensorService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0985E8B2D624AEDD98AA704 /* BleSensorService.swift */; };
+		A5AE1435E9610ECB99F1BE60 /* HealthSample.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAF11D7DD6632C4A0B774083 /* HealthSample.swift */; };
+		A697B41286B9EEC282123682 /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = 3B92AD291B2798C6D592DAAB /* GRDB */; };
+		A76694290A20E97FA1383AB3 /* MetricsGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F44386FB1EB87620542A42E /* MetricsGridView.swift */; };
+		AB4595EDE24357BF51F66E4A /* AppSetting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 933D8BE48E787D366DB89591 /* AppSetting.swift */; };
+		AC25CD6DE5EDAEE8A64FF2C4 /* RideRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C98B2461BA99493A4D6782D3 /* RideRowView.swift */; };
+		ADD05F141783B5FDA10C8067 /* RideSummaryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = D986AF33B3C0FE0D62857BDF /* RideSummaryCard.swift */; };
+		AFB8F0A58B29AACA52529F4F /* ExportServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76FDC36056D10EE7F93E8FCE /* ExportServiceTests.swift */; };
+		B3A00072398620662B4FD35F /* DatabaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 043CE96469ED8579C5D3A844 /* DatabaseTests.swift */; };
+		B3BB3ECAD326BEDB5D8F8E32 /* HeartRateChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9FBC4B7D097A5032776D875 /* HeartRateChartView.swift */; };
+		B4F0234FD67CF9D3D2733DA3 /* WatchConnectivityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6AF6C99E67F16895E1FE82C /* WatchConnectivityService.swift */; };
+		BDF617EEDF3BC6FFE2F8DC5C /* WeatherCodeMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A71188F32BA3744CD854CE /* WeatherCodeMapper.swift */; };
+		BE07D6170D508131E833EE01 /* HealthSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8886FE90B42A23B897539563 /* HealthSummary.swift */; };
+		BE65E9EDF42AC658C10CD804 /* HistoryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6295D08717FF5F0687081486 /* HistoryViewModel.swift */; };
+		C17D339278CAA5BF30C59523 /* FormattersTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0319CAE0A40C99389475729D /* FormattersTests.swift */; };
+		C3BA99E072066BB6D2B235F6 /* WatchLiveRideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 792B481ECFB33FC460723DB0 /* WatchLiveRideView.swift */; };
+		C6BA80F079D8A6D8C75B8658 /* TrailRideTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8948585E87D98C7D6D3DDB56 /* TrailRideTrackerApp.swift */; };
+		C76F3E0FB75353C35E1C1143 /* SensorDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF8C91AA9D4426B41333BC28 /* SensorDevice.swift */; };
+		DD3671E48814090A6AF523DD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1328DC66564AC07D05D09A8 /* ContentView.swift */; };
+		E4A9CA23327D61B7E183C6CA /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54C44FE136B6B30A3AEFD0B6 /* Formatters.swift */; };
+		E5C6B0E3468622DC0C8FD4B8 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C609AA87A0DC4565ECA6C2F5 /* SettingsView.swift */; };
+		E85328AE7E11CDE00BE82688 /* TrailRideComplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C86EF08CE8C239CFB6C4755 /* TrailRideComplication.swift */; };
+		EA052AFD213CF9EB038B5818 /* ElevationChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2E9B75FDCC60C6F83FF87E8 /* ElevationChartView.swift */; };
+		EA5A0B53E4EBFF49A39A2553 /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AEEA8E894C33EB1C8D288A5 /* WeatherService.swift */; };
+		F1E46AC4649646B122BE1C30 /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 380554A82CDDDE99FDC8E9E1 /* AppDependencies.swift */; };
+		F57E7E229F7E229ABB49A023 /* HealthCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A5B07DC0B7A5C8674CE8583 /* HealthCard.swift */; };
+		FC350ED7E25527016BF17363 /* WatchHealthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8F1F8E38CB9DC9A9F6148FB /* WatchHealthService.swift */; };
+		FE7FE5FEDF87D4D845391FD9 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEC9F2D7C7F169C13E32B4E8 /* SettingsViewModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E6C678900C3D36897CF74FE1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1FCA4C70511C71766AE26032 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 490E71857B55494310B01541;
+			remoteInfo = TrailRideTracker;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		003C639B3D6A30E11E32CFBC /* TrackingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingService.swift; sourceTree = "<group>"; };
+		0319CAE0A40C99389475729D /* FormattersTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormattersTests.swift; sourceTree = "<group>"; };
+		043CE96469ED8579C5D3A844 /* DatabaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseTests.swift; sourceTree = "<group>"; };
+		05D6D32988D5A279331C3C90 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		0DEFAF6F1445EC6E94678160 /* CompareView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompareView.swift; sourceTree = "<group>"; };
+		1ACBE65BF9D5A371EBE3C4D9 /* LiveHealthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveHealthViewModel.swift; sourceTree = "<group>"; };
+		1B2153D44D43CE16A197B2DC /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
+		24C76AFC002D7B0F0D1AA560 /* BLESensorPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLESensorPanelView.swift; sourceTree = "<group>"; };
+		27145A82EA2E6D64739570DF /* ExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportService.swift; sourceTree = "<group>"; };
+		27AEE9C3DE01F2776AC3953A /* WeatherSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherSnapshot.swift; sourceTree = "<group>"; };
+		2C86EF08CE8C239CFB6C4755 /* TrailRideComplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrailRideComplication.swift; sourceTree = "<group>"; };
+		3473380ADAAB99B4B9477711 /* GeoUtilsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeoUtilsTests.swift; sourceTree = "<group>"; };
+		37A041CA41080CE08178F868 /* LiveRideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveRideView.swift; sourceTree = "<group>"; };
+		380554A82CDDDE99FDC8E9E1 /* AppDependencies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDependencies.swift; sourceTree = "<group>"; };
+		3AEEA8E894C33EB1C8D288A5 /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherService.swift; sourceTree = "<group>"; };
+		3BE8ECA5B1BF403379D15D54 /* TrailRideTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TrailRideTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3C83875B6F72BACB4661F4C3 /* ExportCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportCard.swift; sourceTree = "<group>"; };
+		3DF35BCA5B026C3BE331A8FD /* SensorPanelViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorPanelViewModel.swift; sourceTree = "<group>"; };
+		40D60800D5B63E1B423603C2 /* RideStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideStatus.swift; sourceTree = "<group>"; };
+		4A0612A12C37EB73F8424636 /* TrailRideTracker.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TrailRideTracker.entitlements; sourceTree = "<group>"; };
+		4AC8F9ABE2FABC0A8FAD73C7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4AE0770045F6B880289F9E7A /* RideDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideDetailViewModel.swift; sourceTree = "<group>"; };
+		54C44FE136B6B30A3AEFD0B6 /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
+		5A5B07DC0B7A5C8674CE8583 /* HealthCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthCard.swift; sourceTree = "<group>"; };
+		619D7A9EC713FD5E451131E8 /* LiveRideViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveRideViewModel.swift; sourceTree = "<group>"; };
+		6295D08717FF5F0687081486 /* HistoryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryViewModel.swift; sourceTree = "<group>"; };
+		6324B467CC75DD48DC7835BD /* RideRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideRepository.swift; sourceTree = "<group>"; };
+		6458FF118668FA9872408C84 /* GeoUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeoUtils.swift; sourceTree = "<group>"; };
+		6F1F99D1C8ED38D66A88B0A6 /* RideControlsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideControlsView.swift; sourceTree = "<group>"; };
+		718074405D1A806E702F6587 /* TrackPoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackPoint.swift; sourceTree = "<group>"; };
+		76FDC36056D10EE7F93E8FCE /* ExportServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportServiceTests.swift; sourceTree = "<group>"; };
+		792B481ECFB33FC460723DB0 /* WatchLiveRideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchLiveRideView.swift; sourceTree = "<group>"; };
+		7A431B7B421CAD5F932BF9D7 /* CompareViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompareViewModel.swift; sourceTree = "<group>"; };
+		88653A4416BA39C3B01CE49C /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		8886FE90B42A23B897539563 /* HealthSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthSummary.swift; sourceTree = "<group>"; };
+		8948585E87D98C7D6D3DDB56 /* TrailRideTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrailRideTrackerApp.swift; sourceTree = "<group>"; };
+		897D14206CFEFD7AC7F27FA1 /* WeatherCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherCard.swift; sourceTree = "<group>"; };
+		89C8759E659DB5DD94D94B17 /* TrailRideWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TrailRideWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8DDBA4C1AAAC9A18AE26B3BB /* TrackingLogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingLogicTests.swift; sourceTree = "<group>"; };
+		8EFC87EE416D77CF6A53FD1F /* TrailRideTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TrailRideTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		933D8BE48E787D366DB89591 /* AppSetting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSetting.swift; sourceTree = "<group>"; };
+		9353398B7BCA389E18D7B829 /* HealthImportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthImportService.swift; sourceTree = "<group>"; };
+		9F44386FB1EB87620542A42E /* MetricsGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricsGridView.swift; sourceTree = "<group>"; };
+		A0D8FE483C43531B415CDBBF /* TrailRideWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrailRideWatchApp.swift; sourceTree = "<group>"; };
+		A1328DC66564AC07D05D09A8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A6AF6C99E67F16895E1FE82C /* WatchConnectivityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnectivityService.swift; sourceTree = "<group>"; };
+		A96AD0BF263A30BF91A34364 /* RideDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideDetailView.swift; sourceTree = "<group>"; };
+		A9FBC4B7D097A5032776D875 /* HeartRateChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeartRateChartView.swift; sourceTree = "<group>"; };
+		ABC339FD5AC44DC1620E4A6B /* RideDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideDetail.swift; sourceTree = "<group>"; };
+		B7DD26B7026E64D159D28C2E /* WeatherParsingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherParsingTests.swift; sourceTree = "<group>"; };
+		C0985E8B2D624AEDD98AA704 /* BleSensorService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BleSensorService.swift; sourceTree = "<group>"; };
+		C1E93C340C15F02C38421EE7 /* WatchRideViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchRideViewModel.swift; sourceTree = "<group>"; };
+		C5F5D529500A915D6FCD3D59 /* StopRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StopRecord.swift; sourceTree = "<group>"; };
+		C609AA87A0DC4565ECA6C2F5 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		C98B2461BA99493A4D6782D3 /* RideRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideRowView.swift; sourceTree = "<group>"; };
+		CA33B47B76CBE812DEFEF2E9 /* AppDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDatabase.swift; sourceTree = "<group>"; };
+		CEC9F2D7C7F169C13E32B4E8 /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		D2E9B75FDCC60C6F83FF87E8 /* ElevationChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElevationChartView.swift; sourceTree = "<group>"; };
+		D5A71188F32BA3744CD854CE /* WeatherCodeMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherCodeMapper.swift; sourceTree = "<group>"; };
+		D986AF33B3C0FE0D62857BDF /* RideSummaryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideSummaryCard.swift; sourceTree = "<group>"; };
+		DB01FDE4A7ACCA1D5E395D32 /* WatchConnectivityServiceWatch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnectivityServiceWatch.swift; sourceTree = "<group>"; };
+		E1B5ED74C2627DE3CD90358F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E8F1F8E38CB9DC9A9F6148FB /* WatchHealthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchHealthService.swift; sourceTree = "<group>"; };
+		F1032D82788CD49767E53403 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F10FE596DAF6F0F280AD8A53 /* TrailRideWatch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TrailRideWatch.entitlements; sourceTree = "<group>"; };
+		F57A1965590DC15106CC73C2 /* SensorSample.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorSample.swift; sourceTree = "<group>"; };
+		F887C493746149136F60ABBE /* Ride.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ride.swift; sourceTree = "<group>"; };
+		FAF11D7DD6632C4A0B774083 /* HealthSample.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthSample.swift; sourceTree = "<group>"; };
+		FF8C91AA9D4426B41333BC28 /* SensorDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorDevice.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7494434D2E5289A1200D705F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A697B41286B9EEC282123682 /* GRDB in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0253CFD102D0D69F87D73967 /* Database */ = {
+			isa = PBXGroup;
+			children = (
+				CA33B47B76CBE812DEFEF2E9 /* AppDatabase.swift */,
+				6324B467CC75DD48DC7835BD /* RideRepository.swift */,
+			);
+			path = Database;
+			sourceTree = "<group>";
+		};
+		1A7490CA8B6FD5A20CA4E07D /* Compare */ = {
+			isa = PBXGroup;
+			children = (
+				0DEFAF6F1445EC6E94678160 /* CompareView.swift */,
+			);
+			path = Compare;
+			sourceTree = "<group>";
+		};
+		397E7FA5FA5E9169767CB6DD /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				1B2153D44D43CE16A197B2DC /* Formatters.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		49CD0181D2C811CA13C68FBD /* Complications */ = {
+			isa = PBXGroup;
+			children = (
+				2C86EF08CE8C239CFB6C4755 /* TrailRideComplication.swift */,
+			);
+			path = Complications;
+			sourceTree = "<group>";
+		};
+		4C0820BBF50D70814CC8AAB2 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				C1E93C340C15F02C38421EE7 /* WatchRideViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		4C1AF0C59C2D4E9EB52540A9 /* RideDetail */ = {
+			isa = PBXGroup;
+			children = (
+				D2E9B75FDCC60C6F83FF87E8 /* ElevationChartView.swift */,
+				3C83875B6F72BACB4661F4C3 /* ExportCard.swift */,
+				5A5B07DC0B7A5C8674CE8583 /* HealthCard.swift */,
+				A9FBC4B7D097A5032776D875 /* HeartRateChartView.swift */,
+				A96AD0BF263A30BF91A34364 /* RideDetailView.swift */,
+				D986AF33B3C0FE0D62857BDF /* RideSummaryCard.swift */,
+				897D14206CFEFD7AC7F27FA1 /* WeatherCard.swift */,
+			);
+			path = RideDetail;
+			sourceTree = "<group>";
+		};
+		5E84012246D8548CF6E008A4 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				C609AA87A0DC4565ECA6C2F5 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		71E8C6C91C28F785912B1C71 /* TrailRideTracker */ = {
+			isa = PBXGroup;
+			children = (
+				8D6CA64F12615D8301F9A8F2 /* App */,
+				0253CFD102D0D69F87D73967 /* Database */,
+				F53FC11C992E89A5F31099A5 /* Models */,
+				BE681DEE42C4CE35DCCF472F /* Services */,
+				D15F2D9DDA8E8D92182CEABE /* Utils */,
+				D337A382A697BDA319F78C18 /* ViewModels */,
+				F32CE39BC281472AE3146AFA /* Views */,
+				4AC8F9ABE2FABC0A8FAD73C7 /* Assets.xcassets */,
+				E1B5ED74C2627DE3CD90358F /* Info.plist */,
+				4A0612A12C37EB73F8424636 /* TrailRideTracker.entitlements */,
+			);
+			path = TrailRideTracker;
+			sourceTree = "<group>";
+		};
+		770DBC32B2BE7BCC9AA6E1ED = {
+			isa = PBXGroup;
+			children = (
+				71E8C6C91C28F785912B1C71 /* TrailRideTracker */,
+				939EE5E0639D63C71BED1A8A /* TrailRideTrackerTests */,
+				9BF4C72DAA32E5FF8BBA5FD7 /* TrailRideWatch */,
+				C59247404163C4FAE35A55E1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		839133D02EA8DC8FDDB3DAB5 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				05D6D32988D5A279331C3C90 /* HistoryView.swift */,
+				C98B2461BA99493A4D6782D3 /* RideRowView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		8D6CA64F12615D8301F9A8F2 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				380554A82CDDDE99FDC8E9E1 /* AppDependencies.swift */,
+				A1328DC66564AC07D05D09A8 /* ContentView.swift */,
+				8948585E87D98C7D6D3DDB56 /* TrailRideTrackerApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		939EE5E0639D63C71BED1A8A /* TrailRideTrackerTests */ = {
+			isa = PBXGroup;
+			children = (
+				043CE96469ED8579C5D3A844 /* DatabaseTests.swift */,
+				76FDC36056D10EE7F93E8FCE /* ExportServiceTests.swift */,
+				0319CAE0A40C99389475729D /* FormattersTests.swift */,
+				3473380ADAAB99B4B9477711 /* GeoUtilsTests.swift */,
+				8DDBA4C1AAAC9A18AE26B3BB /* TrackingLogicTests.swift */,
+				B7DD26B7026E64D159D28C2E /* WeatherParsingTests.swift */,
+			);
+			path = TrailRideTrackerTests;
+			sourceTree = "<group>";
+		};
+		9B1E7F7896BC2C10CEFDEBF5 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				DB01FDE4A7ACCA1D5E395D32 /* WatchConnectivityServiceWatch.swift */,
+				E8F1F8E38CB9DC9A9F6148FB /* WatchHealthService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		9BF4C72DAA32E5FF8BBA5FD7 /* TrailRideWatch */ = {
+			isa = PBXGroup;
+			children = (
+				E741CAE64ABDB6D99F0E4B37 /* App */,
+				49CD0181D2C811CA13C68FBD /* Complications */,
+				9B1E7F7896BC2C10CEFDEBF5 /* Services */,
+				397E7FA5FA5E9169767CB6DD /* Utils */,
+				4C0820BBF50D70814CC8AAB2 /* ViewModels */,
+				DDB6D587B3EB776B76CF627A /* Views */,
+				F1032D82788CD49767E53403 /* Info.plist */,
+				F10FE596DAF6F0F280AD8A53 /* TrailRideWatch.entitlements */,
+			);
+			path = TrailRideWatch;
+			sourceTree = "<group>";
+		};
+		BE681DEE42C4CE35DCCF472F /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				C0985E8B2D624AEDD98AA704 /* BleSensorService.swift */,
+				27145A82EA2E6D64739570DF /* ExportService.swift */,
+				9353398B7BCA389E18D7B829 /* HealthImportService.swift */,
+				003C639B3D6A30E11E32CFBC /* TrackingService.swift */,
+				A6AF6C99E67F16895E1FE82C /* WatchConnectivityService.swift */,
+				3AEEA8E894C33EB1C8D288A5 /* WeatherService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		C59247404163C4FAE35A55E1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3BE8ECA5B1BF403379D15D54 /* TrailRideTracker.app */,
+				8EFC87EE416D77CF6A53FD1F /* TrailRideTrackerTests.xctest */,
+				89C8759E659DB5DD94D94B17 /* TrailRideWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D15F2D9DDA8E8D92182CEABE /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				54C44FE136B6B30A3AEFD0B6 /* Formatters.swift */,
+				6458FF118668FA9872408C84 /* GeoUtils.swift */,
+				88653A4416BA39C3B01CE49C /* Theme.swift */,
+				D5A71188F32BA3744CD854CE /* WeatherCodeMapper.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		D337A382A697BDA319F78C18 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				7A431B7B421CAD5F932BF9D7 /* CompareViewModel.swift */,
+				6295D08717FF5F0687081486 /* HistoryViewModel.swift */,
+				1ACBE65BF9D5A371EBE3C4D9 /* LiveHealthViewModel.swift */,
+				619D7A9EC713FD5E451131E8 /* LiveRideViewModel.swift */,
+				4AE0770045F6B880289F9E7A /* RideDetailViewModel.swift */,
+				3DF35BCA5B026C3BE331A8FD /* SensorPanelViewModel.swift */,
+				CEC9F2D7C7F169C13E32B4E8 /* SettingsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		DCD5542851E9E4712C3C8536 /* LiveRide */ = {
+			isa = PBXGroup;
+			children = (
+				24C76AFC002D7B0F0D1AA560 /* BLESensorPanelView.swift */,
+				37A041CA41080CE08178F868 /* LiveRideView.swift */,
+				9F44386FB1EB87620542A42E /* MetricsGridView.swift */,
+				6F1F99D1C8ED38D66A88B0A6 /* RideControlsView.swift */,
+			);
+			path = LiveRide;
+			sourceTree = "<group>";
+		};
+		DDB6D587B3EB776B76CF627A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				792B481ECFB33FC460723DB0 /* WatchLiveRideView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E741CAE64ABDB6D99F0E4B37 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A0D8FE483C43531B415CDBBF /* TrailRideWatchApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		F32CE39BC281472AE3146AFA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1A7490CA8B6FD5A20CA4E07D /* Compare */,
+				839133D02EA8DC8FDDB3DAB5 /* History */,
+				DCD5542851E9E4712C3C8536 /* LiveRide */,
+				4C1AF0C59C2D4E9EB52540A9 /* RideDetail */,
+				5E84012246D8548CF6E008A4 /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F53FC11C992E89A5F31099A5 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				933D8BE48E787D366DB89591 /* AppSetting.swift */,
+				FAF11D7DD6632C4A0B774083 /* HealthSample.swift */,
+				8886FE90B42A23B897539563 /* HealthSummary.swift */,
+				F887C493746149136F60ABBE /* Ride.swift */,
+				ABC339FD5AC44DC1620E4A6B /* RideDetail.swift */,
+				40D60800D5B63E1B423603C2 /* RideStatus.swift */,
+				FF8C91AA9D4426B41333BC28 /* SensorDevice.swift */,
+				F57A1965590DC15106CC73C2 /* SensorSample.swift */,
+				C5F5D529500A915D6FCD3D59 /* StopRecord.swift */,
+				718074405D1A806E702F6587 /* TrackPoint.swift */,
+				27AEE9C3DE01F2776AC3953A /* WeatherSnapshot.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		490E71857B55494310B01541 /* TrailRideTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FCEC135FC77444CA87DE09AF /* Build configuration list for PBXNativeTarget "TrailRideTracker" */;
+			buildPhases = (
+				D54928D28EC55A688604820B /* Sources */,
+				9262106348449336083877A6 /* Resources */,
+				7494434D2E5289A1200D705F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TrailRideTracker;
+			packageProductDependencies = (
+				3B92AD291B2798C6D592DAAB /* GRDB */,
+			);
+			productName = TrailRideTracker;
+			productReference = 3BE8ECA5B1BF403379D15D54 /* TrailRideTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A855546866D1AB62E6C665E6 /* TrailRideWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3AD8FBE5480C09A279BC7B75 /* Build configuration list for PBXNativeTarget "TrailRideWatch" */;
+			buildPhases = (
+				81B057F3B378F7294307AF70 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TrailRideWatch;
+			packageProductDependencies = (
+			);
+			productName = TrailRideWatch;
+			productReference = 89C8759E659DB5DD94D94B17 /* TrailRideWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CB98187BE70D0758E799A222 /* TrailRideTrackerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 592AB10378DD1AB533DC2A69 /* Build configuration list for PBXNativeTarget "TrailRideTrackerTests" */;
+			buildPhases = (
+				1AB78BD069A0AC800FD2A98A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AD626A14DFDE1CB8511F5646 /* PBXTargetDependency */,
+			);
+			name = TrailRideTrackerTests;
+			packageProductDependencies = (
+			);
+			productName = TrailRideTrackerTests;
+			productReference = 8EFC87EE416D77CF6A53FD1F /* TrailRideTrackerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1FCA4C70511C71766AE26032 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					490E71857B55494310B01541 = {
+						DevelopmentTeam = W3JZD79A92;
+						ProvisioningStyle = Automatic;
+					};
+					A855546866D1AB62E6C665E6 = {
+						DevelopmentTeam = W3JZD79A92;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 40A59EBFB712B4BBEA3D6063 /* Build configuration list for PBXProject "TrailRideTracker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 770DBC32B2BE7BCC9AA6E1ED;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3D6CA37FD10C4B5B71225E4B /* XCRemoteSwiftPackageReference "GRDB" */,
+			);
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				490E71857B55494310B01541 /* TrailRideTracker */,
+				CB98187BE70D0758E799A222 /* TrailRideTrackerTests */,
+				A855546866D1AB62E6C665E6 /* TrailRideWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9262106348449336083877A6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				059D8802E4DA83E69ADFAE6B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1AB78BD069A0AC800FD2A98A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B3A00072398620662B4FD35F /* DatabaseTests.swift in Sources */,
+				AFB8F0A58B29AACA52529F4F /* ExportServiceTests.swift in Sources */,
+				C17D339278CAA5BF30C59523 /* FormattersTests.swift in Sources */,
+				40A70F67DF029B033C33DC19 /* GeoUtilsTests.swift in Sources */,
+				222D651431C1AE8B3BCFD5E6 /* TrackingLogicTests.swift in Sources */,
+				96A372D990378E72F64445EF /* WeatherParsingTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81B057F3B378F7294307AF70 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				977D2178ED9242D647DC4AD4 /* Formatters.swift in Sources */,
+				E85328AE7E11CDE00BE82688 /* TrailRideComplication.swift in Sources */,
+				418F27719615B501C9490564 /* TrailRideWatchApp.swift in Sources */,
+				2601133BF41E9329B19024BF /* WatchConnectivityServiceWatch.swift in Sources */,
+				FC350ED7E25527016BF17363 /* WatchHealthService.swift in Sources */,
+				C3BA99E072066BB6D2B235F6 /* WatchLiveRideView.swift in Sources */,
+				337F23F98F08CBEE8C3AB7CE /* WatchRideViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D54928D28EC55A688604820B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81B0A90621F10528D50F1520 /* AppDatabase.swift in Sources */,
+				F1E46AC4649646B122BE1C30 /* AppDependencies.swift in Sources */,
+				AB4595EDE24357BF51F66E4A /* AppSetting.swift in Sources */,
+				698A858EDC805AD9DFAF4A7C /* BLESensorPanelView.swift in Sources */,
+				A56A8DE741791F2923FB79A3 /* BleSensorService.swift in Sources */,
+				05111AB6D466244D27920B25 /* CompareView.swift in Sources */,
+				10695E733D2C0BE3735CA76C /* CompareViewModel.swift in Sources */,
+				DD3671E48814090A6AF523DD /* ContentView.swift in Sources */,
+				EA052AFD213CF9EB038B5818 /* ElevationChartView.swift in Sources */,
+				4ADECF057CC0E0E13B6CB818 /* ExportCard.swift in Sources */,
+				58DAC3E97017DE08F016B191 /* ExportService.swift in Sources */,
+				E4A9CA23327D61B7E183C6CA /* Formatters.swift in Sources */,
+				69999C1937CB60DE020F7266 /* GeoUtils.swift in Sources */,
+				F57E7E229F7E229ABB49A023 /* HealthCard.swift in Sources */,
+				7FFEC822789AE5435741156E /* HealthImportService.swift in Sources */,
+				A5AE1435E9610ECB99F1BE60 /* HealthSample.swift in Sources */,
+				BE07D6170D508131E833EE01 /* HealthSummary.swift in Sources */,
+				B3BB3ECAD326BEDB5D8F8E32 /* HeartRateChartView.swift in Sources */,
+				659A465EA8509FB8F51DE902 /* HistoryView.swift in Sources */,
+				BE65E9EDF42AC658C10CD804 /* HistoryViewModel.swift in Sources */,
+				1563FA75ED7FDC6CCB26FE2F /* LiveHealthViewModel.swift in Sources */,
+				203A8BE311C09CAB217320A4 /* LiveRideView.swift in Sources */,
+				9D50C359ABB0514C3CF17F2B /* LiveRideViewModel.swift in Sources */,
+				A76694290A20E97FA1383AB3 /* MetricsGridView.swift in Sources */,
+				1F77B83388703D51F404E79B /* Ride.swift in Sources */,
+				8BB1F61C83F177575F460B9D /* RideControlsView.swift in Sources */,
+				718A7553BD3D73B28E35E85E /* RideDetail.swift in Sources */,
+				00B9F0D126890AD426F76548 /* RideDetailView.swift in Sources */,
+				53895727A6A0456CCC8E550E /* RideDetailViewModel.swift in Sources */,
+				9670C045E0E0B8C0B67068B9 /* RideRepository.swift in Sources */,
+				AC25CD6DE5EDAEE8A64FF2C4 /* RideRowView.swift in Sources */,
+				2C4E409E9FB87CE19FF7165B /* RideStatus.swift in Sources */,
+				ADD05F141783B5FDA10C8067 /* RideSummaryCard.swift in Sources */,
+				C76F3E0FB75353C35E1C1143 /* SensorDevice.swift in Sources */,
+				3121FE03E8F7FE84EA87C92E /* SensorPanelViewModel.swift in Sources */,
+				8D91F8FF9256FBEAE574649A /* SensorSample.swift in Sources */,
+				E5C6B0E3468622DC0C8FD4B8 /* SettingsView.swift in Sources */,
+				FE7FE5FEDF87D4D845391FD9 /* SettingsViewModel.swift in Sources */,
+				2E5D681370F28B6D0DC9F92D /* StopRecord.swift in Sources */,
+				11CBDF1A5E9AB2E30D4F1F3B /* Theme.swift in Sources */,
+				5147CFB4555C131CA9DABE15 /* TrackPoint.swift in Sources */,
+				864AE8FFAC36465B3027899D /* TrackingService.swift in Sources */,
+				C6BA80F079D8A6D8C75B8658 /* TrailRideTrackerApp.swift in Sources */,
+				B4F0234FD67CF9D3D2733DA3 /* WatchConnectivityService.swift in Sources */,
+				3B1DB3DDB6A3C52A7F420363 /* WeatherCard.swift in Sources */,
+				BDF617EEDF3BC6FFE2F8DC5C /* WeatherCodeMapper.swift in Sources */,
+				EA5A0B53E4EBFF49A39A2553 /* WeatherService.swift in Sources */,
+				2D1A1EBF650041D077AF07C9 /* WeatherSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AD626A14DFDE1CB8511F5646 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 490E71857B55494310B01541 /* TrailRideTracker */;
+			targetProxy = E6C678900C3D36897CF74FE1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0400149619F55F4307C9C11D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.trailride.TrailRideTrackerTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TrailRideTracker.app/TrailRideTracker";
+			};
+			name = Release;
+		};
+		8569C32B91FD1BA646BD78E3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TrailRideTracker/TrailRideTracker.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W3JZD79A92;
+				INFOPLIST_FILE = TrailRideTracker/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.trailride.tracker;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8A125335EB8DCB7AE1C04105 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.trailride.TrailRideTrackerTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TrailRideTracker.app/TrailRideTracker";
+			};
+			name = Debug;
+		};
+		9D2449F13D2713226FE6C296 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TrailRideTracker/TrailRideTracker.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W3JZD79A92;
+				INFOPLIST_FILE = TrailRideTracker/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.trailride.tracker;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C92852BC60285C00046F901D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TrailRideWatch/TrailRideWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W3JZD79A92;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TrailRideWatch/Info.plist;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.trailride.tracker.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		E0B5C91791C78FE72E766D4E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TrailRideWatch/TrailRideWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W3JZD79A92;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TrailRideWatch/Info.plist;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.trailride.tracker.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		E9775B2CBA4FECF4B551465D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F62EE2C9A8711891D7B0D279 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3AD8FBE5480C09A279BC7B75 /* Build configuration list for PBXNativeTarget "TrailRideWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E0B5C91791C78FE72E766D4E /* Debug */,
+				C92852BC60285C00046F901D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		40A59EBFB712B4BBEA3D6063 /* Build configuration list for PBXProject "TrailRideTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E9775B2CBA4FECF4B551465D /* Debug */,
+				F62EE2C9A8711891D7B0D279 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		592AB10378DD1AB533DC2A69 /* Build configuration list for PBXNativeTarget "TrailRideTrackerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8A125335EB8DCB7AE1C04105 /* Debug */,
+				0400149619F55F4307C9C11D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FCEC135FC77444CA87DE09AF /* Build configuration list for PBXNativeTarget "TrailRideTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8569C32B91FD1BA646BD78E3 /* Debug */,
+				9D2449F13D2713226FE6C296 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3D6CA37FD10C4B5B71225E4B /* XCRemoteSwiftPackageReference "GRDB" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.24.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3B92AD291B2798C6D592DAAB /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3D6CA37FD10C4B5B71225E4B /* XCRemoteSwiftPackageReference "GRDB" */;
+			productName = GRDB;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1FCA4C70511C71766AE26032 /* Project object */;
+}
